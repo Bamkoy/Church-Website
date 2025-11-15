@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapel Of Glory And Power</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css\style.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Chapel Of <span>Glory And Power</span></h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Live Stream -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Welcome to Chapel Of Glory And Power</h2>
+                <p>Where faith meets community and lives are transformed</p>
+                <a href="#live" class="btn">Join Us Live</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Streaming Section -->
+    <section class="live-stream" id="live">
+        <div class="container">
+            <h2 class="section-title">Live Stream</h2>
+            <div class="stream-container">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/live_stream?channel=YOUR_CHANNEL_ID" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="stream-chat">
+                    <h3>Live Chat</h3>
+                    <div class="chat-messages" id="chatMessages">
+                        <!-- Messages will appear here -->
+                    </div>
+                    <form id="chatForm" class="chat-form">
+                        <input type="text" id="chatName" placeholder="Your name" required>
+                        <textarea id="chatMessage" placeholder="Your message" required></textarea>
+                        <button type="submit" class="btn">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Testimonies</h2>
+                <p>Chapel Of Glory And Power was founded in 1996 with a vision to create a welcoming space for people to explore faith and grow spiritually. Today, we're a diverse community committed to serving our city and sharing God's love.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>29+</h3>
+                        <p>Years Serving</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Weekly Attendees</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>NGO Projects</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Church community">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-church"></i>
+                    </div>
+                    <h3>Sunday Worship</h3>
+                    <p>Join us every Sunday at 9:00 AM and 11:00 AM for uplifting worship and biblical teaching.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-praying-hands"></i>
+                    </div>
+                    <h3>Wednesday Prayer</h3>
+                    <p>Midweek prayer gathering every Wednesday at 7:00 PM in the sanctuary.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Youth Ministry</h3>
+                    <p>Friday nights at 7:00 PM for teens with games, worship, and relevant Bible teaching.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="media" id="media">
+        <div class="container">
+            <h2 class="section-title">Sermons & Media</h2>
+            <div class="media-tabs">
+                <button class="tab-btn active" data-tab="video">Video Sermons</button>
+                <button class="tab-btn" data-tab="audio">Audio Messages</button>
+            </div>
+            
+            <div class="tab-content active" id="video">
+                <div class="media-grid">
+                    <div class="media-item">
+                        <div class="media-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sermon thumbnail">
+                            <div class="play-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h3>Finding Peace in Troubled Times</h3>
+                        <p>Pastor John Smith | June 4, 2023</p>
+                        <a href="sermons/sermon1.mp4" class="download-btn" download>Download MP4</a>
+                    </div>
+                    <div class="media-item">
+                        <div class="media-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1523057530100-383d7fbc77a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sermon thumbnail">
+                            <div class="play-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h3>The Power of Forgiveness</h3>
+                        <p>Pastor Sarah Johnson | May 28, 2023</p>
+                        <a href="sermons/sermon2.mp4" class="download-btn" download>Download MP4</a>
+                    </div>
+                    <div class="media-item">
+                        <div class="media-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sermon thumbnail">
+                            <div class="play-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h3>Living With Purpose</h3>
+                        <p>Pastor John Smith | May 21, 2023</p>
+                        <a href="sermons/sermon3.mp4" class="download-btn" download>Download MP4</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="audio">
+                <div class="media-grid">
+                    <div class="media-item">
+                        <div class="media-thumbnail audio">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>Finding Peace in Troubled Times</h3>
+                        <p>Pastor John Smith | June 4, 2023</p>
+                        <a href="sermons/sermon1.mp3" class="download-btn" download>Download MP3</a>
+                    </div>
+                    <div class="media-item">
+                        <div class="media-thumbnail audio">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>The Power of Forgiveness</h3>
+                        <p>Pastor Sarah Johnson | May 28, 2023</p>
+                        <a href="sermons/sermon2.mp3" class="download-btn" download>Download MP3</a>
+                    </div>
+                    <div class="media-item">
+                        <div class="media-thumbnail audio">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>Living With Purpose</h3>
+                        <p>Pastor John Smith | May 21, 2023</p>
+                        <a href="sermons/sermon3.mp3" class="download-btn" download>Download MP3</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Namua Junction Abbattior</p>
+                    <p><i class="fas fa-phone"></i> (+234) 0803-4268-168</p>
+                    <p><i class="fas fa-envelope"></i> info@chapelofgloryandpower.org</p>
+                    
+                    <h3>Service Times</h3>
+                    <p>Sunday: 9:00 AM & 11:00 AM</p>
+                    <p>Wednesday: 7:00 PM</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-spotify"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Chapel Of Glory <span>And Power</span></h2>
+                    <p>Building faith, hope, and love in our community.</p>
+                </div>
+               
+                <div class="footer-connect">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="newsletter">
+                        <h4>Subscribe to Newsletter</h4>
+                        <form id="newsletterForm">
+                            <input type="email" placeholder="Your Email" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Chapel Of Glory And Power. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js\main.js"></script>
+</body>
+</html>
